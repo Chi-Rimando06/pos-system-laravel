@@ -4,38 +4,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>POS System - Home</title>
-
+    <title>Home - Laravel POS</title>
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 </head>
 
 <body>
-
     <div class="container">
         <header>
-            <h1 class="page-title">POS System Dashboard</h1>
-            <nav>
-                <a href="/" class="active">Home</a>
-                <a href="/about">About</a>
-                <a href="/customers">Customers</a>
-                <a href="/users">Users</a>
-            </nav>
+            <h1 class="page-title">Laravel POS Home</h1>
+            @include('partials.nav')
         </header>
 
         <div class="card">
-            <h2>Welcome to Laravel POS Foundations</h2>
+            <h2>Welcome to Laravel POS</h2>
 
-            <img src="{{ asset('images/hi.gif') }}" alt="Hi GIF" class="home-gif">
+            <img src="{{ asset('images/hi.gif') }}"
+                alt="Welcome GIF"
+                class="home-gif">
 
-            <p class="home-content">This system replicates our initial CodeIgniter Point-of-Sale structure using Laravel 12 architecture, featuring controller routing, views, and static array data rendering.</p>
+            <p class="home-content">
+                Welcome to our Laravel Point-of-Sale management system.
+                This application organizes customer and user account records
+                through Laravel routes, controllers, views, validation, and
+                database operations.
+            </p>
+
+            <p class="home-content">
+                Use the navigation above to learn about the project or manage
+                the available records.
+            </p>
         </div>
     </div>
 
     <footer>
         &copy; 2026 Chi | Chiriemie Keith G. Rimando | TC37
     </footer>
-
 </body>
 
 </html>

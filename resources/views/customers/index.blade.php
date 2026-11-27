@@ -15,16 +15,12 @@
     <div class="container">
         <header>
             <h1 class="page-title">Customer Accounts</h1>
-            <nav>
-                <a href="/">Home</a>
-                <a href="/about">About</a>
-                <a href="/customers" class="active">Customers</a>
-                <a href="/users">Users</a>
-            </nav>
+            @include('partials.nav')
         </header>
 
         <div class="card">
             <h2>Customer List</h2>
+            <a href="{{ route('customers.create') }}">Add Customer</a>
             <table>
                 <thead>
                     <tr>
@@ -32,6 +28,7 @@
                         <th>Name</th>
                         <th>Email</th>
                         <th>Contact Number</th>
+                        <th>Actions</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -41,6 +38,9 @@
                         <td>{{ $customer->full_name }}</td>
                         <td>{{ $customer->email }}</td>
                         <td>{{ $customer->phone }}</td>
+                        <td>
+                            <a href="{{ route('customers.edit', $customer) }}">Edit</a>
+                        </td>
                     </tr>
                     @endforeach
                 </tbody>
